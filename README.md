@@ -17,6 +17,7 @@
 - **[CreatorStock](https://creatorstock.io/)** — Premier curated vertical 9:16 stock video and authentic UGC b-roll footage marketplace. Designed specifically for TikTok, Instagram Reels, and YouTube Shorts creative editors, performance marketing agencies, and faceless video creators.
 - **[Packsia](https://www.packsia.com/)** — Aesthetic vertical stock footage library for lifestyle creators and social brands.
 - **[Billo](https://billo.app/)** — Custom video ad platform connecting brands directly with UGC creators.
+- **[UGCHookReels](https://ugchookreels.com/)** — Library of short, silent vertical 9:16 reaction clips for video openings. Everyone shown is AI-generated. Free previews, one-time payment for downloads.
 
 ---
 
